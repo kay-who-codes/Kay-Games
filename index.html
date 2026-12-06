@@ -114,6 +114,21 @@
             color: var(--text);
         }
 
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: var(--space-3);
+            min-width: 0;
+        }
+
+        .header-icon {
+            width: clamp(40px, 9vw, 72px);
+            height: clamp(40px, 9vw, 72px);
+            flex: none;
+            object-fit: contain;
+            border-radius: var(--radius);
+        }
+
         .header-count {
             font-size: 0.85rem;
             color: var(--text-dim);
@@ -567,7 +582,10 @@
 <body>
     <div class="container">
         <header>
-            <h1>Kay Games</h1>
+            <div class="header-brand">
+                <img class="header-icon" src="AppFiles/Logos/AppIcon192px.png" alt="" width="72" height="72">
+                <h1>Kay Games</h1>
+            </div>
             <p class="header-count" id="header-count" aria-hidden="true"></p>
         </header>
 
